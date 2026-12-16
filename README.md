@@ -238,14 +238,3 @@ Then replace `Medical Shop` in the agent's system prompt with your business name
 
 ---
 
-## 6. Repository Layout
-
-```
-/
-├── clinic-booking-agent.sanitized.json   # safe-to-share template (placeholders only)
-├── README.md                             # this file
-├── CHANGES.md                            # what was fixed vs. the original and why
-└── screenshots/                          # canvas, chat demo, sheet, Stripe test payment
-```
-
-*Keep your working export (with real credential IDs) out of the public repo.*
